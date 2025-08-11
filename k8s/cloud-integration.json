@@ -1,0 +1,25 @@
+{
+  "aws": [
+    {
+      "aws": {
+        "athena": [
+          {
+            "bucket": "<ATHENA_BUCKET_NAME>",
+            "region": "<ATHENA_REGION>",
+            "database": "<ATHENA_DATABASE>",
+            "table": "<ATHENA_TABLE>",
+            "workgroup": "<ATHENA_WORKGROUP>",
+            "account": "",
+            "authorizer": {
+              "authorizerType": "AWSAccessKey",
+              "id": "",
+              "secret": ""
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "azure": [],
+  "gcp": []
+}

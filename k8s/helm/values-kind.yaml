@@ -1,0 +1,24 @@
+opencost:
+  ui:
+    ingress:
+      enabled: true
+      ingressClassName: nginx
+      hosts:
+        - host: opencost-192.168.0.100.nip.io
+          paths: ["/"]
+  prometheus:
+    external:
+      enabled: true
+      url: "http://kube-prometheus-stack-prometheus.monitoring.svc:9090"
+    internal:
+      enabled: false
+  cloudIntegrationSecret: cloud-costs
+  cloudCost:
+    enabled: true
+  # customPricing:
+  #   enabled: true
+  #   costModel:
+  #     description: Modified prices based on your internal pricing
+  #     CPU: 1.25
+  #     RAM: 0.50
+  #     storage: 0.25
